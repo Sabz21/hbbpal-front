@@ -40,3 +40,20 @@ a {
     color-scheme: dark;
   }
 }
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #0f172a; /* slate-900 */
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+p {
+  font-size: 14px;
+  color: #475569; /* slate-600 */
+}
